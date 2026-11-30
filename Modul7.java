@@ -196,7 +196,6 @@ public class Modul7 {
                 System.out.print("Nomor pelanggan: ");
                 String number = input.nextLine();
 
-                // Mencari object pelanggan
                 Customer customer = findCustomer(customers, number);
 
                 if (customer == null) {
